@@ -1,0 +1,2 @@
+2026-10-10 06:54:21.938 [INFO] com.sseinfo.drs.multicast.Log --- 192.0.2.10 MonitorRequest001 Category=1 method=-3 channel=0 begin=0 end=0 status=4 text=auth:encrypt error
+2026-10-10 06:59:19.993 [INFO] com.sseinfo.drs.multicast.Log --- 192.0.2.10 MonitorRequest001 Category=1 method=-3 channel=0 begin=0 end=0 status=4 text=auth:encrypt error

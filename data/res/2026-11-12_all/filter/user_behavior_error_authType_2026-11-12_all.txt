@@ -1,0 +1,1 @@
+2026-10-10 06:37:22.408 [INFO] com.sseinfo.drs.multicast.Log --- MonitorAuthType001 authType 1 not equals 2

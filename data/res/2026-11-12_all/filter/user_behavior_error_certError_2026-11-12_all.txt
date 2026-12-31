@@ -1,0 +1,1 @@
+2026-10-10 06:38:22.408 [INFO] com.sseinfo.drs.multicast.Log --- 192.0.2.10 MonitorRequest001 Category=1 method=-4 channel=0 begin=0 end=0 status=4 text=auth:cert error

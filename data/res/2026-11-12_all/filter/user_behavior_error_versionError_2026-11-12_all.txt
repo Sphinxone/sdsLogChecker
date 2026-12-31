@@ -1,0 +1,1 @@
+2026-10-10 06:38:21.936 [INFO] com.sseinfo.drs.multicast.Log --- 192.0.2.10 MonitorRequest001   390 Category=1 method=-5 channel=0 begin=0 end=0 status=4 text=auth:version error 390

@@ -1,0 +1,4 @@
+2026-10-10 06:56:21.013 [INFO] com.sseinfo.drs.multicast.Log --- MonitorUser002 time is error
+2026-10-10 06:56:22.410 [INFO] com.sseinfo.drs.multicast.Log --- MonitorUser002 time is error
+2026-10-10 06:56:21.938 [INFO] com.sseinfo.drs.multicast.Log --- MonitorUser001 time is error
+2026-10-10 06:57:21.938 [INFO] com.sseinfo.drs.multicast.Log --- MonitorUser001 time is error
